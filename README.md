@@ -1,2 +1,2 @@
 # SRE-Portable-Scripts
-A collection of mostly python scripts I have written over time.
+A collection of mostly python scripts I have written over time and a few I have found online/from friends. I will work at making a list here at some point...
